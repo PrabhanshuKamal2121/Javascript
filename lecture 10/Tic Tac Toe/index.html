@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="msg-container hide">
+            <p id="msg">Winner</p>
+            <button id="new-btn">New Game</button>
+        </div>
+        <h1>Tic Tac Toe</h1>
+        <div class="container">
+            <div class="game">
+                <button class="box" ></button>
+                <button class="box" ></button>
+                <button class="box" ></button>
+                <button class="box" ></button>
+                <button class="box" ></button>
+                <button class="box" ></button>
+                <button class="box" ></button>
+                <button class="box" ></button>
+                <button class="box" ></button>
+            </div>
+        </div>
+        <div class="reset">
+            <button class="resetbtn">Reset game</button>
+        </div>
+        <audio controls autoplay loop>
+            <source src="win.mp3" > 
+        </audio>
+        
+    </main>
+    <!-- we can create a div with 9 divs in it and label them as 1,2,3etc..,
+     use the winning pattern to determine if the player has won or not
+     when one player has chosen a sign he is able to place the first
+     sign and start the game, then alternatively we can place cross and zeroes
+     then the first one to match will win. and reset button will refresh the website.-->
+     <!-- make them buttons -->
+    <script src="app1.js"></script>
+</body>
+</html>

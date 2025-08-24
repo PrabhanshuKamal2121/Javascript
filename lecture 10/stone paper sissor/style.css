@@ -1,0 +1,98 @@
+*{
+    margin:0%;
+    padding: 0;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.window{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* border: 2px solid black; */
+}
+h1{
+    text-align: center;
+    height: 5rem;
+    line-height: 5rem;
+}
+
+.choices{
+    height: 200px;
+    width: 200px;
+    /* border-radius: 50%; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    padding: 20px;
+}
+.choices:hover{
+    /* opacity: 0.5; */
+    cursor: pointer;
+    background-color: black;
+    /* scale: 1.1; */
+    transform: scale(1.075);
+}
+.choices1{
+    display: flex;
+    /* border: 2px solid black; */
+    /* border-radius: 50%; */
+    align-items: center;
+    justify-content: center;
+}
+
+img{
+    height: 195px;
+    width: 195px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.score{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* padding: 40px; */
+    /* margin: 20px; */
+}
+.you{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 40px;
+}
+.comp{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;  
+}
+
+.winnerTag{
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 30px;
+}
+.play{
+    display: inline;
+    width:290px;
+    height: 30px;
+    text-align: center;
+    line-height: 30px;
+    background-color: rgb(14, 0, 36);
+    color: white;
+    border-radius: 10px;
+}

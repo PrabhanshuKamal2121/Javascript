@@ -1,0 +1,13 @@
+body{
+    background-color: black;
+}
+
+.paras{
+    background: #4d0198;
+    height: 100px;
+    width: 100px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

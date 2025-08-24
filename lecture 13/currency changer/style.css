@@ -1,0 +1,106 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    background: rgb(20, 20, 20);
+}
+
+.FullConverter{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: aliceblue;
+}
+.dropdown{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+h1{
+    text-align: center;
+    /* padding-top: 8%; */
+    font-family:Helvetica;
+    font-size: 80px;
+}
+
+.amount{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+    /* margin: 20px; */
+    padding: 30px;
+}
+
+p{
+    padding: 10px;
+    font-size: 20px;
+}
+
+.from{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.select-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    /* margin: 20px; */
+}
+#names{
+    margin-left: 16px;
+    font-size: 32px;
+    /* border: 2px solid black; */
+}
+input{
+    font-size: 30px;
+    font-weight:600;
+    color: rgb(255, 123, 0);
+    text-align: center;
+    background-color: blue;
+    border: 2px solid white;
+    height: 70px;
+    width: 440px;
+    border-radius: 8px;
+    /* box-shadow: 2px 2px white; */
+    line-height: 30px;
+}
+
+.to{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.msg{
+    margin-top: 20px;
+    font-size: 30px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button{
+    margin: 20px;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 5px;
+    border: 3px solid rgb(253, 255, 142);
+    background-color: rgb(223, 223, 223);
+    cursor: pointer;
+}
+
+audio{
+    background-color: rgb(240, 240, 240);
+}

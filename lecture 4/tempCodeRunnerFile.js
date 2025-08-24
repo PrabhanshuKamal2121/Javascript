@@ -1,0 +1,1 @@
+let foodItems= ["tomato","potato", "burgir","appol"];

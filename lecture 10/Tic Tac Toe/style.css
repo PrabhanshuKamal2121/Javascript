@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at center, #0f0f0f, #1a1a1a);
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+main {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 1rem;
+}
+
+/* Message Box */
+.msg-container {
+  background: rgba(255, 255, 255, 0.04);
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  color: #ffffff;
+  font-size: 1.2rem;
+  text-align: center;
+  box-shadow: inset 0 0 8px rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+#msg {
+  font-weight: 600;
+  text-shadow: 0 0 8px #ffffff33;
+}
+
+/* Hide class for toggling */
+.hide {
+  display: none;
+}
+
+h1 {
+  color: #f5f5f5;
+  font-size: 2.3rem;
+  text-align: center;
+  text-shadow: 0 0 10px #fff2, 0 0 20px #fff2;
+}
+
+/* Game Board */
+.container {
+  background: rgba(30, 30, 30, 0.5);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 18px;
+  padding: 1.5rem;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.05);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+/* Game Buttons */
+.box {
+  height: 80px;
+  width: 80px;
+  background: #1f1f1f;
+  color: #f0f0f0;
+  font-size: 2.5rem;
+  font-weight: 600;
+  border-radius: 12px;
+  border: none;
+  box-shadow: inset 0 0 6px #ffffff10, 0 0 10px #00000050;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.box:hover:enabled {
+  background: #292929;
+  box-shadow: 0 0 10px #f0f0f055;
+}
+
+.box:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Reset Section */
+.reset {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.resetbtn,
+#new-btn {
+  padding: 0.6rem 1.3rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  background: #ffa940;
+  color: #1a1a1a;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 0 10px #ffa94088;
+  transition: all 0.2s ease;
+}
+
+.resetbtn:hover,
+#new-btn:hover {
+  background: #ffbe63;
+  box-shadow: 0 0 14px #ffa940dd;
+  transform: translateY(-1px);
+}
